@@ -189,20 +189,6 @@
     },
     {
       "parameters": {
-        "maxItems": 3
-      },
-      "type": "n8n-nodes-base.limit",
-      "typeVersion": 1,
-      "position": [
-        1680,
-        -256
-      ],
-      "id": "86b711a9-b72d-4a85-b8f2-fc8a8f570056",
-      "name": "Test: limit 3",
-      "disabled": true
-    },
-    {
-      "parameters": {
         "promptType": "define",
         "text": "=Vacancy:\nTitle: {{ $json.title }}\nSource: {{ $json.source }}\nLink: {{ $json.link }}\n\nDescription:\n{{ $json.description }}",
         "hasOutputParser": true,
@@ -851,17 +837,6 @@
         ]
       ]
     },
-    "Test: limit 3": {
-      "main": [
-        [
-          {
-            "node": "AI: Score job",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
     "Structured Output Parser": {
       "ai_outputParser": [
         [
@@ -999,7 +974,7 @@
       "main": [
         [
           {
-            "node": "Test: limit 3",
+            "node": "AI: Score job",
             "type": "main",
             "index": 0
           }

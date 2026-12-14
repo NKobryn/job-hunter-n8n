@@ -2,6 +2,8 @@
 
 Every morning this n8n workflow collects new vacancies from Djinni and DOU and uses an LLM to score how well each one fits my profile. For good matches it writes a short cover letter, saves everything to Google Sheets and sends me a digest in Telegram.
 
+![Workflow](docs/workflow.png)
+
 ## What it does
 
 1. **Collects vacancies** at 9:00 (Europe/Kyiv) from two sources:
